@@ -1,0 +1,68 @@
+/* Fondo general de la página */
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #ffe6f2, #f5d5ff, #e3e1ff);
+  background-attachment: fixed;
+  font-family: "Poppins", Arial, sans-serif;
+  color: #4a3b58;
+}
+
+/* Contenedor principal */
+#root {
+  padding: 30px;
+}
+
+/* Título principal */
+h1 {
+  font-size: 40px;
+  font-weight: bold;
+  color: #6a0dad;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Subtítulos */
+h3 {
+  margin-top: 30px;
+  color: #5b4a7d;
+}
+
+/* Botones */
+button {
+  background-color: #b180ff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  color: rgb(2, 2, 2);
+  margin-right: 10px;
+  transition: 0.2s;
+}
+
+button:hover {
+  background-color: #9a63ff;
+  transform: scale(1.05);
+}
+
+/* Tarjetas */
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 12px;
+  width: 200px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transition: transform 0.2s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.06);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.22);
+}
+
+/* Imágenes */
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
